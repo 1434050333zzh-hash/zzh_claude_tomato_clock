@@ -1,6 +1,6 @@
-# Build output
-build-output/
+# Dependencies
 node_modules/
-*.exe
-*.dmg
-*.deb
+
+# System files
+.DS_Store
+Thumbs.db
