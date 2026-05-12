@@ -1,0 +1,6 @@
+# Build output
+build-output/
+node_modules/
+*.exe
+*.dmg
+*.deb
